@@ -1,0 +1,238 @@
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+  background-image: url('./css/assists/Dashboard-Background.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+}
+
+
+/* Mobile menu button */
+.mobile-menu-btn {
+  display: none;
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  z-index: 999;
+  background: white;
+  border: none;
+  padding: 10px 12px;
+  font-size: 20px;
+  border-radius: 5px;
+}
+
+/* Sidebar */
+.dashboard-sidebar {
+  width: 260px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.dashboard-sidebar::-webkit-scrollbar {
+  width: 0px;
+}
+
+.dashboard-logo {
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-link,
+.sidebar-link:visited {
+  display: flex;
+  align-items: center;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background-color: transparent;
+  font-size: 15px;
+  text-decoration: none;
+  border: 1px solid rgb(130, 133, 136);
+  transition: 0.7s;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+  background-color: #6A737F;
+  box-shadow: 1px 1px 2px black;
+  border: 1px solid #6A737F;
+}
+
+.icon {
+  margin-right: 10px;
+  color: beige;
+  font-size: 20px;
+}
+
+/* Dropdown */
+.dropdown-toggle {
+  cursor: pointer;
+  width: 100%;
+  border: none;
+  background: none;
+  outline: none;
+  text-align: left;
+}
+
+.arrow-icon {
+  margin-left: auto;
+  transition: 0.3s ease;
+}
+
+.arrow-icon.open {
+  transform: rotate(180deg);
+}
+
+.sidebar-submenu {
+  padding-left: 20px;
+  list-style: none;
+  margin-top: 5px;
+}.ol-sidebar-submenu {
+  counter-reset: section;
+  position: relative;
+  margin-left: 20px;
+  padding-left: 20px;
+  border-left: 2px solid rgba(255, 255, 255, 0.2); /* vertical line */
+}
+
+.ol-sidebar-submenu li {
+  position: relative;
+  margin-bottom: 12px;
+  list-style: none;
+}
+
+.ol-sidebar-submenu li::before {
+  counter-increment: section;
+  content: counter(section);
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  left: 50px;
+  height: 24px;
+  background-color: #ccc;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 24px;
+  font-size: 12px;
+  font-weight: 600;
+  z-index: 1;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-sublink {
+  text-align: center;
+  display: block;
+  margin-left: 40px !important;
+  padding: 12px 40px;
+  font-size: 14px;
+  color: white;
+  background-color: transparent;
+  text-decoration: none !important;
+  border-radius: 6px;
+  transition: all 0.7s ease;
+  margin-left: 10px;
+}
+
+.flex h6{
+  margin-bottom: 0;
+}
+
+.sidebar-sublink:hover,
+.sidebar-sublink.active {
+  background-color: #6A737F;
+  color: white;
+}
+
+
+/* Main content */
+.dashboard-content {
+  flex: 1;
+  background-color: #FFFFFF;
+  padding: 30px;
+  overflow-y: auto;
+  height: 100vh;
+  border-radius: 20px;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .mobile-menu-btn {
+    display: block;
+  }
+
+  .dashboard-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    z-index: 998;
+    transform: translateX(-100%);
+    background-color: rgb(96, 111, 131);
+    width: 250px;
+  }
+
+  .dashboard-sidebar.open {
+    transform: translateX(0);
+  }
+
+  .dashboard-content {
+    padding: 20px;
+  }
+}
+
+.flex h5, p{
+  margin-bottom: 0;
+  font-size: small;
+}
+.flex p{
+  color: #ccc;
+}
+
+
+/* hehe? */
+
+.dashboard-sidebar {
+  width: 260px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  transition: transform 0.3s ease-in-out;
+
+  /* Enable vertical scrolling */
+  overflow-y: auto;
+  max-height: 100vh;
+}
+
+/* Hide scrollbar (cross-browser) */
+.dashboard-sidebar::-webkit-scrollbar {
+  width: 0px;
+  background: transparent; /* Optional */
+}
+.dashboard-sidebar {
+  -ms-overflow-style: none; /* IE/Edge */
+  scrollbar-width: none;    /* Firefox */
+}
+.flex.flex-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.flex.flex-row img {
+  height: 40px;
+  width: auto;
+}

@@ -1,0 +1,180 @@
+.dashboard-home {
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.header {
+  background-color: #EFF0F14D;
+  border: 1px solid #ccc;
+  display: flex;
+  padding: 20px;
+  border-radius: 20px;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.header h2 {
+  font-size: 28px;
+  color: #2d3e50;
+}
+
+.header p {
+  margin: 0;
+  color: #6c757d;
+}
+
+.download-btn {
+  background: linear-gradient(to bottom right, rgb(96, 111, 131), rgb(96, 111, 131), rgb(64, 68, 69));
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s ease;
+}
+
+.download-btn:hover {
+  padding: 10px 25px;
+}
+
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-bottom: 16px;
+}
+
+.card {
+  background-color: #EFF0F14D;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+  border-left: 5px solid blue;
+  position: relative;
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card p {
+  color: #6c757d;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.card h3 {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.card .up {
+  color: green;
+  font-size: 14px;
+}
+
+.card .down {
+  color: red;
+  font-size: 14px;
+}
+
+.dasboard-cards-icons {
+  font-size: 30px;
+}
+
+.charts-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.chart-card {
+  background-color: #EFF0F14D;
+  border-radius: 16px;
+  border: 1px solid #ccc;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.chart-card p {
+  margin-bottom: 10px;
+}
+
+.break-even {
+  background-color: #EFF0F14D;
+  border-radius: 16px;
+  border: 1px solid #ccc;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.break-even h4 {
+  margin-bottom: 0px;
+}
+
+.break-even img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* ===== Table Styling to match screenshot ===== */
+.table-wrapper {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 10px;
+  overflow-x: auto;
+}
+
+.ingredients-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.ingredients-table th {
+  background-color: #EFF0F14D;
+  color: #2d3e50;
+  font-weight: 600;
+  text-align: left;
+  padding: 12px 16px;
+  border: none;
+}
+
+.ingredients-table td {
+  padding: 12px 16px;
+  border: none;
+  color: #555;
+}
+
+.ingredients-table tr {
+  border-bottom: 1px solid transparent;
+}
+
+.ingredients-table tbody tr:hover {
+  background-color: rgba(239, 240, 241, 0.3);
+  border-radius: 8px;
+}
+
+.ingredients-table td:first-child,
+.ingredients-table th:first-child {
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.ingredients-table td:last-child,
+.ingredients-table th:last-child {
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}

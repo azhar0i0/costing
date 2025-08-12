@@ -1,0 +1,146 @@
+.contact-section {
+  background-color: #111;
+  color: white;
+}
+
+.contact-icon {
+  font-size: 24px;
+  color: rgb(96, 111, 131);
+  margin-right: 15px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.info-item:hover .contact-icon {
+  color: white;
+  transform: scale(1.1);
+}
+
+.form-box {
+  background-color: #1b1b1b;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.form-control {
+  background-color: #222;
+  border: 1px solid #333;
+  color: white;
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.form-control:focus {
+  border-color: rgb(96, 111, 131);
+  box-shadow: 0 0 5px rgba(96, 111, 131, 0.5);
+}
+
+.submit-btn {
+  background-color: rgb(96, 111, 131);
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #6f7b8a;
+}
+.contact-section {
+  background-color: #111;
+  color: white;
+}
+
+.contact-icon {
+  font-size: 24px;
+  color: rgb(96, 111, 131);
+  margin-right: 15px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.info-item:hover .contact-icon {
+  color: white;
+  transform: scale(1.1);
+}
+
+.form-box {
+  background-color: #1b1b1b;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.form-control {
+  background-color: #222;
+  border: 1px solid #333;
+  color: white;
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.form-control:focus {
+  border-color: rgb(96, 111, 131);
+  box-shadow: 0 0 5px rgba(96, 111, 131, 0.5);
+}
+
+.submit-btn {
+  background-color: rgb(96, 111, 131);
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #6f7b8a;
+}
+
+.contact-wrapper {
+  background-color: whitesmoke;
+  min-height: 100vh;
+}
+
+.contact-card {
+  background-color: white;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.contact-icon {
+  font-size: 32px;
+  color: rgb(96, 111, 131);
+  transition: transform 0.3s ease;
+}
+
+.contact-card:hover .contact-icon {
+  transform: scale(1.2);
+}
+
+.contact-box {
+  background-color: white;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.contact-box form .form-control {
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+}
+
+.contact-box form .form-control:focus {
+  border-color: rgb(96, 111, 131);
+  box-shadow: 0 0 4px rgba(96, 111, 131, 0.4);
+}

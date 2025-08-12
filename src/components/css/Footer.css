@@ -1,0 +1,47 @@
+/* Dark background and text */
+.footer-dark {
+  background-color: #111; /* Pure dark */
+  color: #ffffff;
+}
+
+/* Description paragraph */
+.footer-description {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* Footer link base styles */
+.footer-link {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 14px;
+  text-decoration: none;
+  display: inline-block;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect underline */
+.footer-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  background-color: rgb(96, 111, 131);
+  transition: width 0.3s ease;
+}
+
+.footer-link:hover {
+  color: rgb(96, 111, 131);
+}
+
+.footer-link:hover::after {
+  width: 100%;
+}
+
+/* Copyright */
+.copyright-text {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 13px;
+}

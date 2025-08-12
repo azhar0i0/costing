@@ -1,0 +1,64 @@
+/* Navbar.css */
+
+nav{
+    padding: 20px 50px !important;
+}
+.fixed-navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.custom-navbar {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1050;
+}
+
+.custom-btn {
+  font-size: 0.9rem;
+  padding: 6px 16px;
+  transition: all 0.3s ease;
+}
+
+.custom-btn:hover {
+  opacity: 0.9;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.nav-learnmore-btn{
+    cursor: pointer;
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+    border: none;
+    background: none;
+    transition: 0.5s;
+}
+.nav-learnmore-btn:hover{
+    color: rgb(96, 111, 131);
+}
+.nav-signup-btn{
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bolder;
+    padding: 5px 25px;
+    border-radius: 20px;
+    background: linear-gradient(to bottom right, rgb(96, 111, 131), rgb(96, 111, 131), rgb(64, 68, 69));
+    color: white;
+    border: 2px solid rgb(96, 111, 131);
+    transition: 1s !important;
+}
+.nav-signup-btn:hover{
+    padding: 5px 25px;
+    border-radius: 20px;
+    background: none;
+    border: 2px solid rgb(96, 111, 131);
+    color: rgb(96, 111, 131);
+}

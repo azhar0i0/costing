@@ -1,0 +1,117 @@
+.hero-section{
+    text-align: center;
+}
+.hero-section h1{
+    font-size: 60px;
+    font-weight: bolder;
+}
+.hero-section h3{
+    font-weight: bolder;
+    color: rgb(96 111 131 / var(--tw-text-opacity, 1));
+}
+
+/* PricingCard.css */
+
+.hero-section {
+  background-color: #f8f9fa;
+}
+
+.badge-popular {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #B2BCC8;
+  color: black;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.custom-btn {
+  background-color: #B2BCC8;
+  color: #000;
+  transition: background-color 0.3s ease;
+}
+
+.custom-btn:hover {
+  background-color: #a0adb8;
+}
+
+.pricing-para-img img{
+    width: 500px;
+    margin-top: 0;
+}
+/* Responsive Typography */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 38px;
+    line-height: 1.3;
+  }
+
+  .hero-section h3 {
+    font-size: 20px;
+  }
+}
+
+/* Pricing Card Buttons and Layout */
+@media (max-width: 576px) {
+  .pricing-card .card-body {
+    padding: 1rem;
+  }
+
+  .pricing-card .card-title {
+    font-size: 1rem;
+  }
+
+  .pricing-card .card-text,
+  .pricing-card ul li {
+    font-size: 0.9rem;
+  }
+
+  .custom-btn {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+  }
+
+  .badge-popular {
+    font-size: 10px;
+    padding: 3px 8px;
+  }
+}
+
+/* Responsive Flex Layout for Custom Solution Section */
+.pricing-para {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.pricing-para-text,
+.pricing-para-img {
+  width: 100%;
+  max-width: 500px;
+}
+
+.pricing-para-img img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Adjust text in Custom Solution section */
+.pricing-para-text h1 {
+  font-size: 28px;
+}
+
+.pricing-para-text h3 {
+  font-size: 18px;
+  margin-bottom: 1rem;
+}
+
+.pricing-para-text p {
+  font-size: 15px;
+}

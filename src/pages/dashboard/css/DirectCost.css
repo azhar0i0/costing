@@ -1,0 +1,220 @@
+/* Container padding */
+
+.Ingredient-btn{
+    background: linear-gradient(to bottom right, rgb(96, 111, 131), rgb(96, 111, 131), rgb(64, 68, 69));
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 40px;
+}
+
+.download-Ingredient-btn{
+    border: 2px solid rgb(96, 111, 131); /* Changed to solid color for border */
+    background-color: transparent; /* Changed to transparent */
+    color: rgb(96, 111, 131); /* Added color for text */
+    padding: 10px 15px;
+    transition: 0.5s;
+    border-radius: 40px;
+    margin-right: 10px;
+}
+
+.download-Ingredient-btn:hover{
+    background: linear-gradient(to bottom right, rgb(96, 111, 131), rgb(96, 111, 131), rgb(64, 68, 69));
+    color: white;
+    border: 2px solid rgb(96, 111, 131); /* Changed to solid color for border */
+    padding: 10px 15px;
+    border-radius: 40px;
+    margin-right: 10px;
+}
+
+@media (max-width:699px) {
+    .ingredients-btns{
+        display: flex; /* Added flex for better button alignment on small screens */
+        flex-direction: column; /* Stack buttons vertically */
+        align-items: center;
+        text-align: center;
+        width: 100%; /* Ensure buttons take full width */
+    }
+    .download-Ingredient-btn{
+        margin-bottom: 10px !important; /* Adjusted margin */
+        padding: 8px 10px;
+        width: 80%; /* Make buttons take more width */
+    }
+    .Ingredient-btn{
+        padding: 8px 10px !important; /* Adjusted padding */
+        width: 80%; /* Make buttons take more width */
+    }
+}
+
+/* Table style */
+.ingredients-table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 20px;
+overflow-x: auto;
+white-space: nowrap;
+}
+
+.ingredients-table th,
+.ingredients-table td {
+text-align: center;
+padding: 12px;
+border: 1px solid #dee2e6;
+vertical-align: middle;
+}
+
+/* Table hover effect */
+.ingredients-table tbody tr:hover {
+background-color: rgba(59, 113, 202, 0.1);
+transition: background-color 0.2s ease-in-out;
+}
+
+/* Icon styling */
+.action-icons {
+font-size: 1.1rem;
+cursor: pointer;
+transition: color 0.3s ease;
+margin: 0 5px;
+}
+
+.action-icons.edit {
+color: #3B71CA;
+}
+.action-icons.edit:hover {
+color: #2357a2;
+}
+
+.action-icons.delete {
+color: #dc3545;
+}
+.action-icons.delete:hover {
+color: #a0202a;
+}
+
+/* Add Button */
+.add-button {
+background-color: #3B71CA;
+color: white;
+padding: 8px 20px;
+border: none;
+border-radius: 6px;
+transition: background-color 0.3s ease;
+}
+.add-button:hover {
+background-color: #2357a2;
+}
+
+/* Form Styling */
+.add-form {
+  background-color: #f8f9fa; /* This background color will make inputs visible */
+  padding: 15px;
+  margin-top: 20px;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  color: black; /* Text color for the form content */
+  flex-grow: 1; /* Allow form to grow and take available space */
+  display: flex; /* Use flexbox for form elements */
+  flex-direction: column; /* Stack form elements vertically */
+}
+
+.add-form input,
+.add-form select {
+  margin-bottom: 10px;
+  width: 100%; /* Ensure inputs take full width of their container */
+  box-sizing: border-box; /* Include padding/border in width */
+  color: black; /* Ensure input text is black on light background */
+}
+
+/* Added labels for form inputs */
+.add-form label {
+    display: block; /* Make labels take full width */
+    margin-bottom: 5px; /* Space between label and input */
+    font-weight: 500; /* Slightly bolder labels */
+    color: black; /* Ensure labels are visible on light background */
+}
+
+
+/* Responsive Scroll Table */
+.table-wrapper {
+overflow-x: auto;
+}
+
+/* Custom scrollbar for table */
+.table-wrapper::-webkit-scrollbar {
+height: 8px;
+}
+.table-wrapper::-webkit-scrollbar-track {
+background: #f1f1f1;
+}
+.table-wrapper::-webkit-scrollbar-thumb {
+background: #3B71CA;
+border-radius: 10px;
+}
+.table-wrapper::-webkit-scrollbar-thumb:hover {
+background: #2357a2;
+}
+
+/* Pagination */
+.pagination-footer {
+    color: black;
+display: flex;
+justify-content: space-between ;
+align-items: center;
+margin-top: 15px;
+flex-wrap: wrap;
+}
+
+.page-link{
+    color: black;
+}
+
+/* Popup Overlay */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Popup Content */
+.popup-content {
+    color: white;
+  border-radius: 12px;
+  padding: 20px; /* Changed from padding-top: 30px to uniform padding */
+  width: 95%; /* Ensures it takes 95% width on smaller screens */
+  max-width: 500px; /* Caps width on larger screens */
+  max-height: 90vh; /* Limits height to 90% of viewport height */
+  overflow-y: auto; /* Enables vertical scrolling if content overflows */
+  margin: 20px auto; /* Adds margin around the popup and centers it horizontally */
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+  animation: fadeInUp 0.3s ease-out;
+  background-color: rgb(96, 111, 131);
+  box-sizing: border-box; /* Ensures padding is included in width/height calculation */
+  display: flex; /* Use flexbox for internal layout */
+  flex-direction: column; /* Stack children vertically */
+
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  /* Hide scrollbar for IE, Edge and Firefox */
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

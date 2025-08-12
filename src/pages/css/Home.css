@@ -1,0 +1,174 @@
+.home-page {
+  background-color: whitesmoke;
+}
+
+.hero-sec{
+    padding: 200px !important;
+}
+
+/* Search Section */
+.search-bar-wrapper {
+  margin-bottom: 40px;
+}
+
+.search-bar-custom {
+  background: white;
+  border-radius: 50px;
+  padding: 10px 20px;
+  width: 100%;
+  max-width: 600px;
+  transition: all 0.3s ease;
+}
+
+.search-bar-custom:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.custom-search-icon {
+  color: rgb(96, 111, 131) !important ;
+  font-size: 1.2rem;
+  margin-right: 10px;
+}
+
+/* Cost Cards */
+.cost-card {
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.cost-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.12);
+}
+
+.cost-icon {
+  color: rgb(96, 111, 131);
+  transition: transform 0.3s ease;
+}
+
+.cost-card:hover .cost-icon {
+  transform: scale(1.1);
+}
+
+/* FAQ Styles */
+.faq-section .accordion-button {
+  background-color: white;
+  color: rgb(96, 111, 131);
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.faq-section .accordion-button:hover {
+  background-color: rgba(96, 111, 131, 0.1);
+}
+
+.accordion-body {
+  background: #fff;
+  border-top: 1px solid #eee;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .hero-sec{
+        padding-top: 80px;
+    }
+  .custom-search-icon {
+    font-size: 1rem;
+  }
+
+  .search-bar-custom {
+    padding: 8px 15px;
+  }
+}
+
+
+/* // HEHE */
+
+/* Responsive adjustments for hero section */
+@media (max-width: 768px) {
+  .home-page section.text-center {
+    padding: 150px 20px 90px 20px !important;
+  }
+
+  .home-page section h2 {
+    font-size: 1.5rem !important;
+  }
+
+  .home-page section p {
+    font-size: 0.95rem !important;
+  }
+
+  .search-bar-custom {
+    max-width: 90%;
+  }
+}
+
+/* Responsive cards layout */
+@media (max-width: 992px) {
+  .cost-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .cost-card .card-title {
+    font-size: 1.1rem;
+  }
+
+  .cost-card .card-text {
+    font-size: 0.95rem;
+  }
+}
+
+/* Smaller font and padding for mobile */
+@media (max-width: 576px) {
+  .card-body {
+    padding: 1rem !important;
+  }
+
+  .cost-icon {
+    font-size: 2rem !important;
+  }
+
+  .cost-card .card-title {
+    font-size: 1rem !important;
+  }
+
+  .cost-card .card-text {
+    font-size: 0.9rem !important;
+  }
+
+  .accordion-button {
+    font-size: 0.95rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .accordion-body {
+    font-size: 0.9rem;
+  }
+
+  .faq-section h2 {
+    font-size: 1.4rem;
+  }
+
+  .faq-section p {
+    font-size: 0.95rem;
+  }
+}
+
+/* Responsive heading sizing for all sections */
+@media (max-width: 480px) {
+  .home-page h2 {
+    font-size: 1.3rem;
+  }
+
+  .home-page p {
+    font-size: 0.9rem;
+  }
+
+  .search-bar-custom input {
+    font-size: 0.9rem;
+  }
+
+  .card-title {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,10 @@
+input.form-control {
+  background-color: #fff !important;
+  color: #000 !important;
+  border: 1px solid #ced4da !important;
+}
+
+input.form-control::placeholder {
+  color: #6c757d;
+  opacity: 1;
+}

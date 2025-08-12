@@ -1,0 +1,95 @@
+.about-page {
+  background-color: whitesmoke;
+}
+
+.font-weight{
+    font-weight: bolder !important;
+    font-size: 60px;
+}
+
+/* HERO */
+.section-hero {
+  min-height: 100vh;
+  background: rgb(96, 111, 131);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 20px;
+}
+
+.section-hero h1 {
+  font-size: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.textSpacing{
+    line-height: 0.9;
+    word-spacing: -10px;
+}
+
+/* PURPOSE */
+.purpose-title {
+  color: rgb(96, 111, 131);
+}
+
+.section-purpose ul.purpose-list {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-top: 1rem;
+  color: #444;
+}
+
+.section-purpose ul li {
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+}
+
+.section-purpose ul li:hover {
+  color: rgb(96, 111, 131);
+  padding-left: 5px;
+}
+
+/* WHY CHOOSE US */
+.section-why {
+  background-color: whitesmoke;
+}
+
+.why-card {
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+}
+
+.icon {
+  font-size: 2.5rem;
+  color: rgb(96, 111, 131);
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.why-card:hover .icon {
+  color: #495867;
+  transform: scale(1.1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 767px) {
+  .section-hero h1 {
+    font-size: 1.2rem;
+  }
+
+  .section-purpose h2,
+  .section-why h2 {
+    font-size: 1.5rem;
+  }
+
+  .section-purpose img {
+    max-width: 100%;
+    height: auto;
+  }
+}

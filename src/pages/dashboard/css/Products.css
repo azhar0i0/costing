@@ -1,0 +1,35 @@
+.accordion-button {
+    font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #eef3f7;
+    color: #3B71CA;
+}
+
+.accordion-body ul li:hover {
+    background-color: #f8f9fa;
+    padding: 0px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button.btn.btn-dark:hover {
+    background-color: #1c1c1c;
+}
+
+.list-unstyled li {
+    transition: 0.5s;
+}
+
+.add-product-btn {
+    background: linear-gradient(to bottom right, rgb(96, 111, 131), rgb(96, 111, 131), rgb(64, 68, 69));
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 40px;
+}
+
+.custom-placeholder::placeholder{
+    color: gray;
+}
